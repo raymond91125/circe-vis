@@ -25,7 +25,7 @@ Caenorhabditis elegans.” Nature,
 Related repositories:
 
 - [CIRCE](https://github.com/raymond91125/circe) (knowledge-graph core + project home)
-- [CIRCE visualization](https://github.com/raymond91125/circe-viz) (this repo)
+- [CIRCE visualization](https://github.com/raymond91125/circe-vis) (this repo)
 - [NemaNode](https://github.com/zhenlab-ltri/NemaNode) (upstream, via FunCoNN)
 
 This project is in beta and has not yet been peer reviewed. Data and code are
